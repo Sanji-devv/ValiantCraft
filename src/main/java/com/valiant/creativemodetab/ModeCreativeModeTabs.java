@@ -28,6 +28,7 @@ public final class ModeCreativeModeTabs
                         output.accept(ModBlocks.ADAMANTINE_BLOCK);
                         output.accept(ModBlocks.ADAMANTINE_ORE);
                         output.accept(ModBlocks.ADAMANTINE_DEEPSLATE_ORE);
+                        output.accept(ModBlocks.ADVANCED_BREWING_STAND);
                     }).build());
 
     public static void registerModCreativeModeTabs()

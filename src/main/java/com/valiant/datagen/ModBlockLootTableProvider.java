@@ -32,6 +32,7 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider
         dropSelf(ModBlocks.ADAMANTINE_BLOCK);
         dropSelf(ModBlocks.ADAMANTINE_ORE);
         dropSelf(ModBlocks.ADAMANTINE_DEEPSLATE_ORE);
+        dropSelf(ModBlocks.ADVANCED_BREWING_STAND);
         add(ModBlocks.ADAMANTINE_ORE, createOreDrop(ModBlocks.ADAMANTINE_ORE, ModItems.RAW_ADAMANTINE));
         add(ModBlocks.ADAMANTINE_DEEPSLATE_ORE, createMultipleOreDrops(ModBlocks.ADAMANTINE_DEEPSLATE_ORE, ModItems.RAW_ADAMANTINE, 1,3));
     }

@@ -1,40 +1,91 @@
 # gradle
-
 .gradle/
+.kotlin/
 build/
+target/
 out/
 classes/
 
-# eclipse
+# generated datagen cache (generated assets/data themselves are project files)
+src/main/generated/.cache/
 
+# local Gradle and IDE state
+local.properties
+
+# local environment and editor backups
+.env
+.env.*
+!.env.example
+*.local
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# eclipse
 *.launch
+.classpath
+.project
+.settings/
+.metadata/
+.factorypath
+/bin/
 
 # idea
-
 .idea/
 *.iml
 *.ipr
 *.iws
 
 # vscode
-
-.settings/
 .vscode/
-bin/
-.classpath
-.project
+.history/
+.fleet/
+
+# netbeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/.nb-gradle/
 
 # macos
-
 *.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Icon?
 
-# fabric
+# windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 
+# Minecraft runtime data when the game is launched outside run/
+/crash-reports/
+/logs/
+/screenshots/
+/saves/
+/resourcepacks/
+/options.txt
+/optionsof.txt
+/servers.dat
+/usercache.json
+/command_history.txt
+/launcher_profiles.json
+
+# Fabric / Loom run directory
 run/
 
 # java
-
-hs_err_*.log
+*.class
+hs_err_pid*.log
 replay_*.log
 *.hprof
 *.jfr
+*.log
+*.pid
+*.stackdump
+core
+core.*

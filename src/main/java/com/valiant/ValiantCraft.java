@@ -3,6 +3,8 @@ package com.valiant;
 import com.valiant.creativemodetab.ModeCreativeModeTabs;
 import com.valiant.item.ModItems;
 import com.valiant.block.ModBlocks;
+import com.valiant.block.entity.ModBlockEntities;
+import com.valiant.menu.ModMenus;
 import com.valiant.block.ModBlockMiningRestrictions;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.Identifier;
@@ -20,6 +22,8 @@ public class ValiantCraft implements ModInitializer
 		ModeCreativeModeTabs.registerModCreativeModeTabs();
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
+		ModBlockEntities.register();
+		ModMenus.register();
 		ModBlockMiningRestrictions.register();
 	}
 

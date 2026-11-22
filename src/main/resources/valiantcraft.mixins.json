@@ -5,6 +5,9 @@
 	"mixins": [
 		"ExampleMixin"
 	],
+	"client": [
+		"MenuScreensInvoker"
+	],
 	"injectors": {
 		"defaultRequire": 1
 	},

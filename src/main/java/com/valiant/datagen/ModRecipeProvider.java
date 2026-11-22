@@ -55,6 +55,15 @@ public class ModRecipeProvider extends FabricRecipeProvider
                         .unlockedBy(getHasName(ModBlocks.ADAMANTINE_BLOCK), has(ModBlocks.ADAMANTINE_BLOCK))
                         .group("adamantine")
                         .save(output);
+
+                shaped(RecipeCategory.MISC, ModBlocks.ADVANCED_BREWING_STAND)
+                        .pattern("A A")
+                        .pattern(" B ")
+                        .pattern("A A")
+                        .define('A', ModItems.ADAMANTINE)
+                        .define('B', net.minecraft.world.item.Items.BREWING_STAND)
+                        .unlockedBy(getHasName(ModItems.ADAMANTINE), has(ModItems.ADAMANTINE))
+                        .save(output);
             }
         };
     }
