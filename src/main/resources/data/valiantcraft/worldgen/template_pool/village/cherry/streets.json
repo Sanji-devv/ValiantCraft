@@ -1,0 +1,15 @@
+{
+  "name": "valiantcraft:village/cherry/streets",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "valiantcraft:village/cherry/streets/straight",
+        "projection": "terrain_matching",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}

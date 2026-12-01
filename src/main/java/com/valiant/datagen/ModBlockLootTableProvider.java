@@ -18,30 +18,27 @@ import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntPr
 
 import java.util.concurrent.CompletableFuture;
 
-public class ModBlockLootTableProvider extends FabricBlockLootSubProvider
-{
+public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
 
-    public ModBlockLootTableProvider(FabricPackOutput packOutput, CompletableFuture<HolderLookup.Provider> registriesFuture)
-    {
+    public ModBlockLootTableProvider(FabricPackOutput packOutput,
+            CompletableFuture<HolderLookup.Provider> registriesFuture) {
         super(packOutput, registriesFuture);
     }
 
     @Override
-    public void generate()
-    {
+    public void generate() {
         dropSelf(ModBlocks.ADAMANTINE_BLOCK);
         dropSelf(ModBlocks.ADAMANTINE_ORE);
         dropSelf(ModBlocks.ADAMANTINE_DEEPSLATE_ORE);
-        dropSelf(ModBlocks.ADVANCED_BREWING_STAND);
         add(ModBlocks.ADAMANTINE_ORE, createOreDrop(ModBlocks.ADAMANTINE_ORE, ModItems.RAW_ADAMANTINE));
-        add(ModBlocks.ADAMANTINE_DEEPSLATE_ORE, createMultipleOreDrops(ModBlocks.ADAMANTINE_DEEPSLATE_ORE, ModItems.RAW_ADAMANTINE, 1,3));
+        add(ModBlocks.ADAMANTINE_DEEPSLATE_ORE,
+                createMultipleOreDrops(ModBlocks.ADAMANTINE_DEEPSLATE_ORE, ModItems.RAW_ADAMANTINE, 1, 3));
     }
 
-    public LootTable.Builder createMultipleOreDrops(final Block block, Item item, int minDrops, int maxDrops)
-    {
-        return this.createSilkTouchDispatchTable(block, (LootPoolEntryContainer.Builder)
-                this.applyExplosionDecay(block, ((UniformContainerBase.Builder)
-                        LootItem.lootTableItem(item).apply(SetItemCountFunction.setCount(ContextIntProviders.between(minDrops, maxDrops))))
+    public LootTable.Builder createMultipleOreDrops(final Block block, Item item, int minDrops, int maxDrops) {
+        return this.createSilkTouchDispatchTable(block, (LootPoolEntryContainer.Builder) this.applyExplosionDecay(block,
+                LootItem.lootTableItem(item)
+                        .apply(SetItemCountFunction.setCount(ContextIntProviders.between(minDrops, maxDrops)))
                         .apply(ApplyBonusCount.addOreBonusCount(this.enchantments.getOrThrow(Enchantments.FORTUNE)))));
     }
 }
