@@ -22,6 +22,9 @@ public class ModModelProvider extends FabricModelProvider
         blockModelGenerators.createTrivialCube(ModBlocks.ADAMANTINE_BLOCK);
         blockModelGenerators.createTrivialCube(ModBlocks.ADAMANTINE_ORE);
         blockModelGenerators.createTrivialCube(ModBlocks.ADAMANTINE_DEEPSLATE_ORE);
+        blockModelGenerators.createTrivialCube(ModBlocks.SILVER_ORE);
+        blockModelGenerators.createTrivialCube(ModBlocks.DEEPSLATE_SILVER_ORE);
+        blockModelGenerators.createTrivialCube(ModBlocks.SILVER_BLOCK);
     }
 
     @Override
@@ -33,5 +36,8 @@ public class ModModelProvider extends FabricModelProvider
         //ORES
         itemModelGenerators.generateFlatItem(ModItems.RAW_ADAMANTINE, ModelTemplates.FLAT_ITEM);
         itemModelGenerators.generateFlatItem(ModItems.ADAMANTINE, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.RAW_SILVER, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.SILVER_INGOT, ModelTemplates.FLAT_ITEM);
+        itemModelGenerators.generateFlatItem(ModItems.SILVER_NUGGET, ModelTemplates.FLAT_ITEM);
     }
 }

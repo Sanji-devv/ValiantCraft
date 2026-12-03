@@ -14,6 +14,9 @@ public final class ModItems {
 	// ORE
 	public static final Item RAW_ADAMANTINE = register("raw_adamantine", new Item.Properties());
 	public static final Item ADAMANTINE = register("adamantine", new Item.Properties());
+	public static final Item RAW_SILVER = register("raw_silver", new Item.Properties());
+	public static final Item SILVER_INGOT = register("silver_ingot", new Item.Properties());
+	public static final Item SILVER_NUGGET = register("silver_nugget", new Item.Properties());
 
 	private static Item register(String path, Item.Properties properties) {
 		var id = ValiantCraft.id(path);

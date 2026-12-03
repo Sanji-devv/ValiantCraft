@@ -27,6 +27,16 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider
                 .add(BuiltInRegistries.BLOCK.getResourceKey(ModBlocks.ADAMANTINE_ORE).orElseThrow())
                 .add(BuiltInRegistries.BLOCK.getResourceKey(ModBlocks.ADAMANTINE_DEEPSLATE_ORE).orElseThrow());
 
+        builder(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(BuiltInRegistries.BLOCK.getResourceKey(ModBlocks.SILVER_BLOCK).orElseThrow())
+                .add(BuiltInRegistries.BLOCK.getResourceKey(ModBlocks.SILVER_ORE).orElseThrow())
+                .add(BuiltInRegistries.BLOCK.getResourceKey(ModBlocks.DEEPSLATE_SILVER_ORE).orElseThrow());
+
+        builder(BlockTags.NEEDS_IRON_TOOL)
+                .add(BuiltInRegistries.BLOCK.getResourceKey(ModBlocks.SILVER_BLOCK).orElseThrow())
+                .add(BuiltInRegistries.BLOCK.getResourceKey(ModBlocks.SILVER_ORE).orElseThrow())
+                .add(BuiltInRegistries.BLOCK.getResourceKey(ModBlocks.DEEPSLATE_SILVER_ORE).orElseThrow());
+
         // These blocks require a tool tier above diamond. Lower-tier pickaxes mine them slowly
         // and cannot harvest drops; netherite pickaxes remain a valid tier.
         builder(BlockTags.INCORRECT_FOR_DIAMOND_TOOL)

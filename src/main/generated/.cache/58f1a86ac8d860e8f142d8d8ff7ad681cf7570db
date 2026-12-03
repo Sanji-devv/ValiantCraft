@@ -1,4 +1,5 @@
 // 26.3	-999999999-01-01T00:00:00	ValiantCraft/Tags for minecraft:block
 1e48391d8ea45b1401e6f60d3c680c5195355218 data/minecraft/tags/block/incorrect_for_diamond_tool.json
-1e48391d8ea45b1401e6f60d3c680c5195355218 data/minecraft/tags/block/mineable/pickaxe.json
+474f9c77896f8cc95bedad73a3e161a06079a10f data/minecraft/tags/block/mineable/pickaxe.json
+0e4d30b1d163e9173f24e1823e7fc4cecd8cde18 data/minecraft/tags/block/needs_iron_tool.json
 1e48391d8ea45b1401e6f60d3c680c5195355218 data/valiantcraft/tags/block/needs_netherite_pickaxe.json

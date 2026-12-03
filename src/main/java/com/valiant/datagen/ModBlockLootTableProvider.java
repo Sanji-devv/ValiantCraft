@@ -33,6 +33,9 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
         add(ModBlocks.ADAMANTINE_ORE, createOreDrop(ModBlocks.ADAMANTINE_ORE, ModItems.RAW_ADAMANTINE));
         add(ModBlocks.ADAMANTINE_DEEPSLATE_ORE,
                 createMultipleOreDrops(ModBlocks.ADAMANTINE_DEEPSLATE_ORE, ModItems.RAW_ADAMANTINE, 1, 3));
+        dropSelf(ModBlocks.SILVER_BLOCK);
+        add(ModBlocks.SILVER_ORE, createOreDrop(ModBlocks.SILVER_ORE, ModItems.RAW_SILVER));
+        add(ModBlocks.DEEPSLATE_SILVER_ORE, createOreDrop(ModBlocks.DEEPSLATE_SILVER_ORE, ModItems.RAW_SILVER));
     }
 
     public LootTable.Builder createMultipleOreDrops(final Block block, Item item, int minDrops, int maxDrops) {

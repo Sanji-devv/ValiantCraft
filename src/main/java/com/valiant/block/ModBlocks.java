@@ -31,6 +31,13 @@ public final class ModBlocks {
 			properties -> new DropExperienceBlock(UniformInt.of(3, 7),
 					properties.strength(6f).requiresCorrectToolForDrops().sound(SoundType.NETHERITE_BLOCK)));
 
+	public static final Block SILVER_ORE = registerBlock("silver_ore",
+			properties -> new Block(properties.strength(3f).requiresCorrectToolForDrops().sound(SoundType.STONE)));
+	public static final Block DEEPSLATE_SILVER_ORE = registerBlock("deepslate_silver_ore",
+			properties -> new Block(properties.strength(4.5f).requiresCorrectToolForDrops().sound(SoundType.DEEPSLATE)));
+	public static final Block SILVER_BLOCK = registerBlock("silver_block",
+			properties -> new Block(properties.strength(5f, 6f).requiresCorrectToolForDrops().sound(SoundType.METAL)));
+
 	private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {
 		Block toRegister = function.apply(BlockBehaviour.Properties.of().setId(
 				ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(ValiantCraft.MOD_ID, name))));

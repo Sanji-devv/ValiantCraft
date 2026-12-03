@@ -39,6 +39,32 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 oreBlasting(adamantineSmeltingInputs, RecipeCategory.MISC, CookingBookCategory.BLOCKS,
                         ModItems.ADAMANTINE, 0.25f, 100, "adamantine");
 
+                List<ItemLike> silverSmeltingInputs = List.of(ModItems.RAW_SILVER, ModBlocks.SILVER_ORE,
+                        ModBlocks.DEEPSLATE_SILVER_ORE);
+                oreSmelting(silverSmeltingInputs, RecipeCategory.MISC, CookingBookCategory.BLOCKS,
+                        ModItems.SILVER_INGOT, 0.7f, 200, "silver");
+                oreBlasting(silverSmeltingInputs, RecipeCategory.MISC, CookingBookCategory.BLOCKS,
+                        ModItems.SILVER_INGOT, 0.7f, 100, "silver");
+
+                shaped(RecipeCategory.MISC, ModBlocks.SILVER_BLOCK)
+                        .pattern("SSS").pattern("SSS").pattern("SSS")
+                        .define('S', ModItems.SILVER_INGOT)
+                        .unlockedBy(getHasName(ModItems.SILVER_INGOT), has(ModItems.SILVER_INGOT))
+                        .save(output);
+                shapeless(RecipeCategory.MISC, ModItems.SILVER_INGOT, 9)
+                        .requires(ModBlocks.SILVER_BLOCK)
+                        .unlockedBy(getHasName(ModBlocks.SILVER_BLOCK), has(ModBlocks.SILVER_BLOCK))
+                        .save(output, "valiantcraft:silver_ingot_from_block");
+                shaped(RecipeCategory.MISC, ModItems.SILVER_INGOT)
+                        .pattern("NNN").pattern("NNN").pattern("NNN")
+                        .define('N', ModItems.SILVER_NUGGET)
+                        .unlockedBy(getHasName(ModItems.SILVER_NUGGET), has(ModItems.SILVER_NUGGET))
+                        .save(output, "valiantcraft:silver_ingot_from_nuggets");
+                shapeless(RecipeCategory.MISC, ModItems.SILVER_NUGGET, 9)
+                        .requires(ModItems.SILVER_INGOT)
+                        .unlockedBy(getHasName(ModItems.SILVER_INGOT), has(ModItems.SILVER_INGOT))
+                        .save(output);
+
                 // CRAFTING
                 shaped(RecipeCategory.MISC, ModBlocks.ADAMANTINE_BLOCK)
                         .pattern("RRR")

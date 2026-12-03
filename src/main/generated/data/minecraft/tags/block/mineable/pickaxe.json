@@ -2,6 +2,9 @@
   "values": [
     "valiantcraft:adamantine_block",
     "valiantcraft:adamantine_ore",
-    "valiantcraft:adamantine_deepslate_ore"
+    "valiantcraft:adamantine_deepslate_ore",
+    "valiantcraft:silver_block",
+    "valiantcraft:silver_ore",
+    "valiantcraft:deepslate_silver_ore"
   ]
 }

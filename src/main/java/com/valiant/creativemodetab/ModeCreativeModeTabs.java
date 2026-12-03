@@ -25,6 +25,12 @@ public final class ModeCreativeModeTabs {
                         output.accept(ModBlocks.ADAMANTINE_BLOCK);
                         output.accept(ModBlocks.ADAMANTINE_ORE);
                         output.accept(ModBlocks.ADAMANTINE_DEEPSLATE_ORE);
+                        output.accept(ModItems.RAW_SILVER);
+                        output.accept(ModItems.SILVER_INGOT);
+                        output.accept(ModItems.SILVER_NUGGET);
+                        output.accept(ModBlocks.SILVER_ORE);
+                        output.accept(ModBlocks.DEEPSLATE_SILVER_ORE);
+                        output.accept(ModBlocks.SILVER_BLOCK);
                     }).build());
 
     public static void registerModCreativeModeTabs() {

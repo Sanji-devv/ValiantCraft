@@ -4,6 +4,7 @@ import com.valiant.creativemodetab.ModeCreativeModeTabs;
 import com.valiant.item.ModItems;
 import com.valiant.block.ModBlocks;
 import com.valiant.block.ModBlockMiningRestrictions;
+import com.valiant.worldgen.ModOreGeneration;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
@@ -19,6 +20,7 @@ public class ValiantCraft implements ModInitializer {
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
 		ModBlockMiningRestrictions.register();
+		ModOreGeneration.register();
 	}
 
 	public static Identifier id(String path) {
